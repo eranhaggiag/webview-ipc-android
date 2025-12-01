@@ -1,0 +1,112 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.targetapp"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <permission
+11-->[androidx.core:core:1.12.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/bce4a581b592628684567ebbdc65e12b/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+12        android:name="com.targetapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+12-->[androidx.core:core:1.12.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/bce4a581b592628684567ebbdc65e12b/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+13        android:protectionLevel="signature" />
+13-->[androidx.core:core:1.12.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/bce4a581b592628684567ebbdc65e12b/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+14
+15    <uses-permission android:name="com.targetapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+15-->[androidx.core:core:1.12.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/bce4a581b592628684567ebbdc65e12b/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+15-->[androidx.core:core:1.12.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/bce4a581b592628684567ebbdc65e12b/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+16
+17    <application
+17-->/Users/eranhagguag/glide-dev/webview/target_app/src/main/AndroidManifest.xml:5:5-16:19
+18        android:allowBackup="true"
+18-->/Users/eranhagguag/glide-dev/webview/target_app/src/main/AndroidManifest.xml:6:9-35
+19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+19-->[androidx.core:core:1.12.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/bce4a581b592628684567ebbdc65e12b/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+20        android:debuggable="true"
+21        android:extractNativeLibs="false"
+22        android:label="Target App"
+22-->/Users/eranhagguag/glide-dev/webview/target_app/src/main/AndroidManifest.xml:7:9-35
+23        android:supportsRtl="true"
+23-->/Users/eranhagguag/glide-dev/webview/target_app/src/main/AndroidManifest.xml:8:9-35
+24        android:testOnly="true" >
+25        <provider
+25-->/Users/eranhagguag/glide-dev/webview/target_app/src/main/AndroidManifest.xml:10:9-14:38
+26            android:name="com.targetapp.DataExchangeProvider"
+26-->/Users/eranhagguag/glide-dev/webview/target_app/src/main/AndroidManifest.xml:11:13-49
+27            android:authorities="com.targetapp.dataexchange"
+27-->/Users/eranhagguag/glide-dev/webview/target_app/src/main/AndroidManifest.xml:12:13-61
+28            android:enabled="true"
+28-->/Users/eranhagguag/glide-dev/webview/target_app/src/main/AndroidManifest.xml:14:13-35
+29            android:exported="true" />
+29-->/Users/eranhagguag/glide-dev/webview/target_app/src/main/AndroidManifest.xml:13:13-36
+30        <provider
+30-->[androidx.emoji2:emoji2:1.2.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/59a7e8b63c3babd8c073d2ebfe4404e7/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+31            android:name="androidx.startup.InitializationProvider"
+31-->[androidx.emoji2:emoji2:1.2.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/59a7e8b63c3babd8c073d2ebfe4404e7/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+32            android:authorities="com.targetapp.androidx-startup"
+32-->[androidx.emoji2:emoji2:1.2.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/59a7e8b63c3babd8c073d2ebfe4404e7/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+33            android:exported="false" >
+33-->[androidx.emoji2:emoji2:1.2.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/59a7e8b63c3babd8c073d2ebfe4404e7/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+34            <meta-data
+34-->[androidx.emoji2:emoji2:1.2.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/59a7e8b63c3babd8c073d2ebfe4404e7/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+35                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+35-->[androidx.emoji2:emoji2:1.2.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/59a7e8b63c3babd8c073d2ebfe4404e7/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+36                android:value="androidx.startup" />
+36-->[androidx.emoji2:emoji2:1.2.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/59a7e8b63c3babd8c073d2ebfe4404e7/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+37            <meta-data
+37-->[androidx.lifecycle:lifecycle-process:2.6.1] /Users/eranhagguag/.gradle/caches/8.12/transforms/76394c740b2b9eba97cc6d4004626806/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:29:13-31:52
+38                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+38-->[androidx.lifecycle:lifecycle-process:2.6.1] /Users/eranhagguag/.gradle/caches/8.12/transforms/76394c740b2b9eba97cc6d4004626806/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:30:17-78
+39                android:value="androidx.startup" />
+39-->[androidx.lifecycle:lifecycle-process:2.6.1] /Users/eranhagguag/.gradle/caches/8.12/transforms/76394c740b2b9eba97cc6d4004626806/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:31:17-49
+40            <meta-data
+40-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/32a868405ce996d95b18292ae9c982fc/transformed/profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+41                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+41-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/32a868405ce996d95b18292ae9c982fc/transformed/profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+42                android:value="androidx.startup" />
+42-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/32a868405ce996d95b18292ae9c982fc/transformed/profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+43        </provider>
+44
+45        <receiver
+45-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/32a868405ce996d95b18292ae9c982fc/transformed/profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+46            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+46-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/32a868405ce996d95b18292ae9c982fc/transformed/profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+47            android:directBootAware="false"
+47-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/32a868405ce996d95b18292ae9c982fc/transformed/profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+48            android:enabled="true"
+48-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/32a868405ce996d95b18292ae9c982fc/transformed/profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+49            android:exported="true"
+49-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/32a868405ce996d95b18292ae9c982fc/transformed/profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+50            android:permission="android.permission.DUMP" >
+50-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/32a868405ce996d95b18292ae9c982fc/transformed/profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+51            <intent-filter>
+51-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/32a868405ce996d95b18292ae9c982fc/transformed/profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+52                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+52-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/32a868405ce996d95b18292ae9c982fc/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+52-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/32a868405ce996d95b18292ae9c982fc/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+53            </intent-filter>
+54            <intent-filter>
+54-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/32a868405ce996d95b18292ae9c982fc/transformed/profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+55                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+55-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/32a868405ce996d95b18292ae9c982fc/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+55-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/32a868405ce996d95b18292ae9c982fc/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+56            </intent-filter>
+57            <intent-filter>
+57-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/32a868405ce996d95b18292ae9c982fc/transformed/profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+58                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+58-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/32a868405ce996d95b18292ae9c982fc/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+58-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/32a868405ce996d95b18292ae9c982fc/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+59            </intent-filter>
+60            <intent-filter>
+60-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/32a868405ce996d95b18292ae9c982fc/transformed/profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+61                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+61-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/32a868405ce996d95b18292ae9c982fc/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+61-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/eranhagguag/.gradle/caches/8.12/transforms/32a868405ce996d95b18292ae9c982fc/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+62            </intent-filter>
+63        </receiver>
+64    </application>
+65
+66</manifest>
